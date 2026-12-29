@@ -145,7 +145,8 @@ export default function TeknologiContent() {
             <div className="commodity-selector" style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '20px' }}>
               <a
                 href="/katalog-produk-biji-kopi.pdf"
-                download
+                target="_blank"
+                rel="noopener noreferrer"
                 className="commodity-card commodity-download"
                 style={{
                   background:
@@ -155,15 +156,16 @@ export default function TeknologiContent() {
                   textDecoration: "none",
                 }}
               >
-                <span className="commodity-icon">☕</span>
+                <span className="commodity-icon" aria-hidden="true">☕</span>
                 <div className="commodity-info">
-                  <h2>Unduh Katalog Biji Kopi</h2>
+                  <h2>Lihat Katalog Biji Kopi</h2>
                 </div>
               </a>
 
               <a
                 href="/katalog-produk-gula-kelapa.pdf"
-                download
+                target="_blank"
+                rel="noopener noreferrer"
                 className="commodity-card commodity-download"
                 style={{
                   background:
@@ -173,9 +175,9 @@ export default function TeknologiContent() {
                   textDecoration: "none",
                 }}
               >
-                <span className="commodity-icon">🥥</span>
+                <span className="commodity-icon" aria-hidden="true">🥥</span>
                 <div className="commodity-info">
-                  <h2>Unduh Katalog Gula Kelapa</h2>
+                  <h2>Lihat Katalog Gula Kelapa</h2>
                 </div>
               </a>
             </div>
